@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       - name: 🧰 Set up Flutter
-        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: '3.47.9'
           channel: stable
@@ -76,7 +76,7 @@ jobs:
         # The pinned action downloads wheels with --require-hashes on every run.
         env:
           PIP_CACHE_DIR: ${{ runner.temp }}/security-pip-cache
-        uses: zizmorcore/zizmor-action@27d989be9329e6cff7f80baf450ca83bf4c94898 # reviewed 2026-10-09
+        uses: zizmorcore/zizmor-action@3fad594c7b9a736b2a222eb753c7167a64c6b04b # reviewed 2026-10-09
         with:
           version: '1.30.1'
           advanced-security: false
